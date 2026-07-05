@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Add Customer · Universal CRM</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+      <div class="nav-section">
+        <div class="label">Main</div>
+         <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Day 2 build</div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="search">
+          <span>🔍</span><input type="search" placeholder="Search…" />
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn">🔔<span class="badge-dot"></span></button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div><div class="name">Nino</div><div class="role">Administrator</div></div>
+            <span class="chev">▾</span>
+            <div class="dropdown"><a href="#">My Profile</a><hr /><a href="./login.html">Sign out</a></div>
+          </div>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="page-head">
+          <div>
+            <h1>Add Customer</h1>
+            <p><a href="./customers.html">← Back to customers</a></p>
+          </div>
+        </div>
+
+        <form class="form-card" onsubmit="event.preventDefault(); alert('Customer saved (demo)'); window.location='./customers.html';">
+          <h2>Customer Details</h2>
+          <p class="hint">Fill in the customer information below. Required fields are marked with *.</p>
+
+          <div class="form-grid">
+            <div class="section-title">Personal Information</div>
+            <div><label>First Name *</label><input required placeholder="e.g. Emma" /></div>
+            <div><label>Last Name *</label><input required placeholder="e.g. Morgan" /></div>
+            <div><label>Email *</label><input type="email" required placeholder="emma@company.com" /></div>
+            <div><label>Phone</label><input type="tel" placeholder="+1 415-555-0100" /></div>
+
+            <div class="section-title">Company</div>
+            <div><label>Company Name</label><input placeholder="Northwind Inc." /></div>
+            <div><label>Job Title</label><input placeholder="Head of Operations" /></div>
+            <div>
+              <label>Customer Type</label>
+              <select><option>Enterprise</option><option>SMB</option><option>Startup</option></select>
+            </div>
+            <div>
+              <label>Status</label>
+              <select><option>Active</option><option>Pending</option><option>Inactive</option></select>
+            </div>
+
+            <div class="section-title">Address</div>
+            <div class="full"><label>Street Address</label><input placeholder="123 Market Street" /></div>
+            <div><label>City</label><input placeholder="San Francisco" /></div>
+            <div><label>State / Region</label><input placeholder="CA" /></div>
+            <div><label>ZIP / Postal Code</label><input placeholder="94103" /></div>
+            <div><label>Country</label>
+              <select><option>United States</option><option>Canada</option><option>United Kingdom</option><option>Other</option></select>
+            </div>
+
+            <div class="section-title">Notes</div>
+            <div class="full"><label>Additional Notes</label><textarea placeholder="Any context that would help your team…"></textarea></div>
+          </div>
+
+          <div class="form-actions">
+            <a class="btn btn-outline btn-sm" href="./customers.html">Cancel</a>
+            <button type="submit" class="btn btn-sm">Save Customer</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

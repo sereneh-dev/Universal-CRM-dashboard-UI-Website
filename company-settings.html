@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Company Settings · Universal CRM</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+      <div class="nav-section">
+        <div class="label">Main</div>
+        <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="nav-section">
+        <div class="label">Account</div>
+        <a class="nav-item " href="./profile.html">👤 <span>Profile</span></a>
+        <a class="nav-item active" href="./account-settings.html">⚙️ <span>Settings</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Universal CRM</div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <div class="search"><span>🔍</span><input type="search" placeholder="Search…" /></div>
+        <div class="top-actions">
+          <button class="icon-btn" onclick="location.href='./notifications.html'">🔔<span class="badge-dot"></span></button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div><div class="name">Nino</div><div class="role">Administrator</div></div>
+            <span class="chev">▾</span>
+            <div class="dropdown"><a href="./profile.html">My Profile</a><a href="./account-settings.html">Settings</a><hr /><a href="./login.html">Sign out</a></div>
+          </div>
+        </div>
+      </header>
+      <section class="content">
+<div class="page-head"><div><h1>Company Settings</h1><p>Configure organization-wide preferences.</p></div></div>
+        <div class="settings-grid">
+                  <aside class="settings-nav">
+          <a href="./profile.html" class="">👤 Profile</a>
+          <a href="./account-settings.html" class="">⚙️ Account</a>
+          <a href="./company-settings.html" class="active">🏢 Company</a>
+          <a href="./notifications.html" class="">🔔 Notifications</a>
+          <a href="#" class="">🔒 Security</a>
+        </aside>
+          <div>
+            <div class="settings-section">
+              <h3>Company Info</h3><p class="sub">Your organization details.</p>
+              <div class="form-grid">
+                <div><label>Company name</label><input value="Universal CRM Inc." /></div>
+                <div><label>Website</label><input value="https://universalcrm.co" /></div>
+                <div><label>Industry</label><select><option>SaaS</option><option>Retail</option><option>Finance</option></select></div>
+                <div><label>Company size</label><select><option>50–100</option><option>100–250</option><option>250+</option></select></div>
+                <div class="full"><label>Address</label><input value="500 Market St, San Francisco, CA 94105" /></div>
+                <div><label>Default currency</label><select><option>USD</option><option>EUR</option><option>GBP</option></select></div>
+                <div><label>Timezone</label><select><option>Pacific Time (PT)</option><option>UTC</option></select></div>
+              </div>
+              <div class="form-actions"><button class="btn btn-sm">Save Company Info</button></div>
+            </div>
+            <div class="settings-section">
+              <h3>Team & Billing</h3><p class="sub">Manage your plan and members.</p>
+              <div class="switch-row"><div class="info"><h4>Plan</h4><p>Business · 9/user/month · Renews Aug 12, 2026</p></div><button class="btn btn-outline btn-sm" style="width:auto">Upgrade</button></div>
+              <div class="switch-row"><div class="info"><h4>Members</h4><p>18 active users · 22 licenses</p></div><button class="btn btn-outline btn-sm" style="width:auto">Manage</button></div>
+              <div class="switch-row"><div class="info"><h4>Data export</h4><p>Download all your CRM data.</p></div><button class="btn btn-outline btn-sm" style="width:auto">Export</button></div>
+            </div>
+          </div>
+        </div>
+      </section>
+         <footer class="footer-bar" style="text-align: center;">
+          <div>© 2026 Universal CRM · All rights reserved.</div>
+          <div><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></div>
+        </footer>
+    </div>
+</div>
+</body>
+</html>

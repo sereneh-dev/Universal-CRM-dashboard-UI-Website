@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login · Universal CRM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="auth-wrap">
+    <aside class="auth-brand">
+      <div class="brand-logo"><div class="dot">U</div> Universal CRM</div>
+      <div class="brand-copy">
+        <h1>Manage your customers, all in one place.</h1>
+        <p>Track leads, monitor revenue, and grow your business with a modern CRM built for teams.</p>
+      </div>
+      <div class="brand-foot">© 2026 Universal CRM. All rights reserved.</div>
+    </aside>
+    <main class="auth-form-wrap">
+      <form class="auth-card" onsubmit="event.preventDefault(); window.location='./dashboard.html';">
+        <h2>Welcome back</h2>
+        <p class="subtitle">Sign in to your account to continue.</p>
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input id="email" type="email" placeholder="you@company.com" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" type="password" placeholder="••••••••" required />
+        </div>
+        <div class="form-row">
+          <label><input type="checkbox" /> Remember me</label>
+          <a href="forgot-password.html">Forgot password?</a>
+        </div>
+        <button class="btn" type="submit">Sign in</button>
+        <p class="auth-foot">Don't have an account? <a href="#">Create one</a></p>
+      </form>
+    </main>
+  </div>
+</body>
+</html>

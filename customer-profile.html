@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Customer Profile · Universal CRM</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+      <div class="nav-section">
+        <div class="label">Main</div>
+         <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Day 2 build</div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="search"><span>🔍</span><input type="search" placeholder="Search…" /></div>
+        <div class="top-actions">
+          <button class="icon-btn">🔔<span class="badge-dot"></span></button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div><div class="name">Nino</div><div class="role">Administrator</div></div>
+            <span class="chev">▾</span>
+            <div class="dropdown"><a href="#">My Profile</a><hr /><a href="./login.html">Sign out</a></div>
+          </div>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="page-head">
+          <div>
+            <h1>Customer Profile</h1>
+            <p><a href="./customers.html">← Back to customers</a></p>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn-outline btn-sm">✎ Edit</button>
+            <button class="btn btn-sm">✉ Contact</button>
+          </div>
+        </div>
+
+        <div class="profile-grid">
+          <!-- LEFT: Profile card -->
+          <div class="profile-card">
+            <div class="profile-hero">
+              <div class="avatar-lg">EM</div>
+              <h2>Emma Morgan</h2>
+              <div class="title">Head of Operations · Northwind Inc.</div>
+              <span class="badge success">Active Customer</span>
+            </div>
+            <ul class="info-list">
+              <li><span class="k">Email</span><span class="v">emma@northwind.com</span></li>
+              <li><span class="k">Phone</span><span class="v">+1 415-555-0142</span></li>
+              <li><span class="k">Company</span><span class="v">Northwind Inc.</span></li>
+              <li><span class="k">Type</span><span class="v">Enterprise</span></li>
+              <li><span class="k">Location</span><span class="v">San Francisco, CA</span></li>
+              <li><span class="k">Customer since</span><span class="v">Jun 12, 2024</span></li>
+              <li><span class="k">Revenue</span><span class="v">$48,200</span></li>
+              <li><span class="k">Owner</span><span class="v">  Nino</span></li>
+            </ul>
+          </div>
+
+          <!-- RIGHT: tabs & content -->
+          <div class="profile-card">
+            <div class="tabs">
+              <div class="tab active">Overview</div>
+              <div class="tab">Deals</div>
+              <div class="tab">Activity</div>
+              <div class="tab">Notes</div>
+              <div class="tab">Files</div>
+            </div>
+
+            <!-- mini stats -->
+            <div class="stats" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 20px;">
+              <div class="stat-card">
+                <div class="top"><div class="label">Open Deals</div><div class="icon-box blue">💼</div></div>
+                <div class="value">3</div><div class="delta">+1 this month</div>
+              </div>
+              <div class="stat-card">
+                <div class="top"><div class="label">Total Spend</div><div class="icon-box green">💰</div></div>
+                <div class="value">$48.2K</div><div class="delta">+12% YoY</div>
+              </div>
+              <div class="stat-card">
+                <div class="top"><div class="label">Tickets</div><div class="icon-box orange">🎫</div></div>
+                <div class="value">2</div><div class="delta down">1 open</div>
+              </div>
+            </div>
+
+            <h3 style="font-size:15px; font-weight:600; margin-bottom:14px;">Recent Activity</h3>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-dot">✉</div>
+                <div>
+                  <div class="text"><b>Email sent</b> — Q3 renewal proposal</div>
+                  <div class="time">2 hours ago · by Nino</div>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot">📞</div>
+                <div>
+                  <div class="text"><b>Call logged</b>  24-minute discovery call</div>
+                  <div class="time">Yesterday · by Mark</div>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot">💼</div>
+                <div>
+                  <div class="text"><b>Deal updated</b>  Enterprise plan moved to Proposal</div>
+                  <div class="time">3 days ago · by Nino</div>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot">📝</div>
+                <div>
+                  <div class="text"><b>Note added</b>  Prefers Friday afternoon meetings</div>
+                  <div class="time">1 week ago · by Nino</div>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot">✅</div>
+                <div>
+                  <div class="text"><b>Task completed</b>  Send onboarding kit</div>
+                  <div class="time">2 weeks ago · by Priya Shah</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

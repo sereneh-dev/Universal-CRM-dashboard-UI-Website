@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Calendar · Universal CRM</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+      <div class="nav-section">
+        <div class="label">Main</div>
+        <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="nav-section">
+        <div class="label">Account</div>
+        <a class="nav-item " href="./profile.html">👤 <span>Profile</span></a>
+        <a class="nav-item " href="./account-settings.html">⚙️ <span>Settings</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Universal CRM</div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <div class="search"><span>🔍</span><input type="search" placeholder="Search…" /></div>
+        <div class="top-actions">
+          <button class="icon-btn" onclick="location.href='./notifications.html'">🔔<span class="badge-dot"></span></button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div><div class="name">Nino</div><div class="role">Administrator</div></div>
+            <span class="chev">▾</span>
+            <div class="dropdown"><a href="./profile.html">My Profile</a><a href="./account-settings.html">Settings</a><hr /><a href="./login.html">Sign out</a></div>
+          </div>
+        </div>
+      </header>
+      <section class="content">
+<div class="page-head"><div><h1>Calendar</h1><p>Your schedule for the month.</p></div>
+          <button class="btn btn-sm" onclick="location='./meetings.html'">＋ New Event</button>
+        </div>
+        <div class="calendar-wrap">
+          <div class="cal-head">
+            <div class="cal-nav"><button>‹</button><h3>July 2026</h3><button>›</button></div>
+            <div class="tabs-pill"><a class="active" href="#">Month</a><a href="#">Week</a><a href="#">Day</a></div>
+          </div>
+          <div class="cal-grid">
+            <div class="dow">Sun</div><div class="dow">Mon</div><div class="dow">Tue</div><div class="dow">Wed</div><div class="dow">Thu</div><div class="dow">Fri</div><div class="dow">Sat</div>
+            <div class="cal-day muted"><div class="n">28</div></div>
+            <div class="cal-day muted"><div class="n">29</div></div>
+            <div class="cal-day muted"><div class="n">30</div></div>
+            <div class="cal-day "><div class="n">1</div></div><div class="cal-day "><div class="n">2</div></div><div class="cal-day "><div class="n">3</div></div><div class="cal-day "><div class="n">4</div></div><div class="cal-day "><div class="n">5</div></div><div class="cal-day "><div class="n">6</div></div><div class="cal-day "><div class="n">7</div></div><div class="cal-day today"><div class="n">8</div><div class="evt">10:00 Acme</div></div><div class="cal-day "><div class="n">9</div><div class="evt purple">14:30 Sync</div></div><div class="cal-day "><div class="n">10</div></div><div class="cal-day "><div class="n">11</div><div class="evt green">Contract</div></div><div class="cal-day "><div class="n">12</div></div><div class="cal-day "><div class="n">13</div></div><div class="cal-day "><div class="n">14</div></div><div class="cal-day "><div class="n">15</div><div class="evt">QBR</div></div><div class="cal-day "><div class="n">16</div></div><div class="cal-day "><div class="n">17</div></div><div class="cal-day "><div class="n">18</div></div><div class="cal-day "><div class="n">19</div></div><div class="cal-day "><div class="n">20</div></div><div class="cal-day "><div class="n">21</div></div><div class="cal-day "><div class="n">22</div><div class="evt purple">Team lunch</div></div><div class="cal-day "><div class="n">23</div></div><div class="cal-day "><div class="n">24</div></div><div class="cal-day "><div class="n">25</div></div><div class="cal-day "><div class="n">26</div></div><div class="cal-day "><div class="n">27</div></div><div class="cal-day "><div class="n">28</div></div><div class="cal-day "><div class="n">29</div></div><div class="cal-day "><div class="n">30</div></div>
+            <div class="cal-day muted"><div class="n">1</div></div>
+            <div class="cal-day muted"><div class="n">2</div></div>
+          </div>
+        </div>
+      </section>
+       <footer class="footer-bar"style="text-align: center;>
+          <div>© 2026 Universal CRM · All rights reserved.</div>
+          <div><a href="privacy.html">Privacy</a> · <a href="#">Terms</a> · <a href="support.html">Support</a></div>
+        </footer>
+    </div>
+</div>
+</body>
+</html>

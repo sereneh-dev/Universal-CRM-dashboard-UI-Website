@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Customers · Universal CRM</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+      <div class="nav-section">
+        <div class="label">Main</div>
+         <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="nav-section">
+        <div class="label">Workspace</div>
+        <a class="nav-item" href="#">👤 <span>Employees</span></a>
+        <a class="nav-item" href="#">📊 <span>Reports</span></a>
+        <a class="nav-item" href="#">⚙️ <span>Settings</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Day 2 build</div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="search">
+          <span>🔍</span>
+          <input type="search" placeholder="Search customers, leads, deals…" />
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" title="Notifications">🔔<span class="badge-dot"></span></button>
+          <button class="icon-btn" title="Messages">✉️</button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div>
+              <div class="name">Nino</div>
+              <div class="role">Administrator</div>
+            </div>
+            <span class="chev">▾</span>
+            <div class="dropdown">
+              <a href="#">My Profile</a>
+              <a href="#">Account Settings</a>
+              <hr />
+              <a href="./login.html">Sign out</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="page-head">
+          <div>
+            <h1>Customers</h1>
+            <p>Manage your customer directory, contacts, and account details.</p>
+          </div>
+          <a class="btn btn-sm" href="./add-customer.html">＋ Add Customer</a>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-inline">
+            <span>🔍</span>
+            <input type="search" placeholder="Search by name, email, or company…" />
+          </div>
+          <select class="filter-select">
+            <option>All Status</option><option>Active</option><option>Inactive</option><option>Pending</option>
+          </select>
+          <select class="filter-select">
+            <option>All Types</option><option>Enterprise</option><option>SMB</option><option>Startup</option>
+          </select>
+          <select class="filter-select">
+            <option>Sort: Newest</option><option>Sort: Oldest</option><option>Sort: A → Z</option>
+          </select>
+          <button class="btn btn-sm btn-outline">⬇ Export</button>
+        </div>
+
+        <div class="table-wrap">
+          <div class="table-scroll">
+            <table class="data">
+              <thead>
+                <tr>
+                  <th>Customer</th><th>Company</th><th>Email</th><th>Phone</th>
+                  <th>Type</th><th>Status</th><th>Revenue</th><th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">EM</div><div><div class="u-name">Emma Morgan</div><div class="u-sub">Added Jun 12</div></div></div></td>
+                  <td>Northwind Inc.</td><td>emma@northwind.com</td><td>+1 415-555-0142</td>
+                  <td>Enterprise</td><td><span class="badge success">Active</span></td><td>$48,200</td>
+                  <td><div class="row-actions">
+                    <a class="row-btn" href="./customer-profile.html" title="View">👁</a>
+                    <button class="row-btn" title="Edit">✎</button>
+                    <button class="row-btn danger" title="Delete">🗑</button>
+                  </div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">JC</div><div><div class="u-name">James Carter</div><div class="u-sub">Added Jun 08</div></div></div></td>
+                  <td>Bluewave Studios</td><td>james@bluewave.io</td><td>+1 212-555-0198</td>
+                  <td>SMB</td><td><span class="badge success">Active</span></td><td>$12,750</td>
+                  <td><div class="row-actions">
+                    <a class="row-btn" href="./customer-profile.html" title="View">👁</a>
+                    <button class="row-btn" title="Edit">✎</button>
+                    <button class="row-btn danger" title="Delete">🗑</button>
+                  </div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">LR</div><div><div class="u-name">Liam Rivera</div><div class="u-sub">Added Jun 03</div></div></div></td>
+                  <td>Acme Labs</td><td>liam@acmelabs.com</td><td>+1 646-555-0177</td>
+                  <td>Startup</td><td><span class="badge warning">Pending</span></td><td>$3,400</td>
+                  <td><div class="row-actions">
+                    <a class="row-btn" href="./customer-profile.html" title="View">👁</a>
+                    <button class="row-btn" title="Edit">✎</button>
+                    <button class="row-btn danger" title="Delete">🗑</button>
+                  </div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">SP</div><div><div class="u-name">Sophia Patel</div><div class="u-sub">May 29</div></div></div></td>
+                  <td>Helix Analytics</td><td>sophia@helix.co</td><td>+1 305-555-0123</td>
+                  <td>Enterprise</td><td><span class="badge success">Active</span></td><td>$86,900</td>
+                  <td><div class="row-actions">
+                    <a class="row-btn" href="./customer-profile.html" title="View">👁</a>
+                    <button class="row-btn" title="Edit">✎</button>
+                    <button class="row-btn danger" title="Delete">🗑</button>
+                  </div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">NK</div><div><div class="u-name">Noah Kim</div><div class="u-sub">May 24</div></div></div></td>
+                  <td>Orbit Freight</td><td>noah@orbitfr.com</td><td>+1 773-555-0189</td>
+                  <td>SMB</td><td><span class="badge danger">Inactive</span></td><td>$0</td>
+                  <td><div class="row-actions">
+                    <a class="row-btn" href="./customer-profile.html" title="View">👁</a>
+                    <button class="row-btn" title="Edit">✎</button>
+                    <button class="row-btn danger" title="Delete">🗑</button>
+                  </div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">AC</div><div><div class="u-name">Ava Chen</div><div class="u-sub">May 21</div></div></div></td>
+                  <td>Lumen Health</td><td>ava@lumen.health</td><td>+1 415-555-0155</td>
+                  <td>Enterprise</td><td><span class="badge success">Active</span></td><td>$54,300</td>
+                  <td><div class="row-actions">
+                    <a class="row-btn" href="./customer-profile.html" title="View">👁</a>
+                    <button class="row-btn" title="Edit">✎</button>
+                    <button class="row-btn danger" title="Delete">🗑</button>
+                  </div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">MO</div><div><div class="u-name">Mia O'Neil</div><div class="u-sub">May 17</div></div></div></td>
+                  <td>Cascade Retail</td><td>mia@cascade.shop</td><td>+1 503-555-0111</td>
+                  <td>SMB</td><td><span class="badge success">Active</span></td><td>$21,050</td>
+                  <td><div class="row-actions">
+                    <a class="row-btn" href="./customer-profile.html" title="View">👁</a>
+                    <button class="row-btn" title="Edit">✎</button>
+                    <button class="row-btn danger" title="Delete">🗑</button>
+                  </div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">EF</div><div><div class="u-name">Ethan Foster</div><div class="u-sub">May 12</div></div></div></td>
+                  <td>Vantage Media</td><td>ethan@vantage.tv</td><td>+1 917-555-0166</td>
+                  <td>Startup</td><td><span class="badge warning">Pending</span></td><td>$1,200</td>
+                  <td><div class="row-actions">
+                    <a class="row-btn" href="./customer-profile.html" title="View">👁</a>
+                    <button class="row-btn" title="Edit">✎</button>
+                    <button class="row-btn danger" title="Delete">🗑</button>
+                  </div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <div>Showing <b>1–8</b> of <b>2,845</b> customers</div>
+            <div class="pager">
+              <button disabled>‹</button>
+              <button class="active">1</button>
+              <button>2</button>
+              <button>3</button>
+              <button>4</button>
+              <button>…</button>
+              <button>356</button>
+              <button>›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

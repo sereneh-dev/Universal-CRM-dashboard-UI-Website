@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Notifications · Universal CRM</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+      <div class="nav-section">
+        <div class="label">Main</div>
+         <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="nav-section">
+        <div class="label">Account</div>
+        <a class="nav-item " href="./profile.html">👤 <span>Profile</span></a>
+        <a class="nav-item " href="./account-settings.html">⚙️ <span>Settings</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Universal CRM</div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <div class="search"><span>🔍</span><input type="search" placeholder="Search…" /></div>
+        <div class="top-actions">
+          <button class="icon-btn" onclick="location.href='./notifications.html'">🔔<span class="badge-dot"></span></button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div><div class="name">Nino</div><div class="role">Administrator</div></div>
+            <span class="chev">▾</span>
+            <div class="dropdown"><a href="./profile.html">My Profile</a><a href="./account-settings.html">Settings</a><hr /><a href="./login.html">Sign out</a></div>
+          </div>
+        </div>
+      </header>
+      <section class="content">
+<div class="page-head"><div><h1>Notifications</h1><p>Stay up to date with what's happening.</p></div>
+          <button class="btn btn-outline btn-sm">Mark all as read</button>
+        </div>
+        <div class="tabs-pill"><a class="active" href="#">All</a><a href="#">Unread</a><a href="#">Mentions</a><a href="#">Tasks</a></div>
+        <div class="notif-list">
+          <div class="notif-item unread"><div class="notif-icon" style="background:#dbeafe;color:#2563eb">💼</div><div class="n-text"><b>New deal</b> · Acme Corp signed a $24,000 contract.<div class="n-time">10 minutes ago</div></div><div class="notif-dot"></div></div>
+          <div class="notif-item unread"><div class="notif-icon" style="background:#d1fae5;color:#059669">✅</div><div class="n-text"><b>Task completed</b> · Priya finished "Follow up with Globex".<div class="n-time">1 hour ago</div></div><div class="notif-dot"></div></div>
+          <div class="notif-item"><div class="notif-icon" style="background:#ede9fe;color:#7c3aed">📅</div><div class="n-text"><b>Meeting reminder</b> · Discovery call with Olivia Grant at 10:00 AM.<div class="n-time">3 hours ago</div></div></div>
+          <div class="notif-item"><div class="notif-icon" style="background:#fef3c7;color:#b45309">⚠️</div><div class="n-text"><b>Overdue task</b> · "Update knowledge base" is 2 days overdue.<div class="n-time">Yesterday</div></div></div>
+          <div class="notif-item"><div class="notif-icon" style="background:#fee2e2;color:#b91c1c">🔒</div><div class="n-text"><b>Security</b> · New login from Chrome on macOS.<div class="n-time">2 days ago</div></div></div>
+          <div class="notif-item"><div class="notif-icon" style="background:#dbeafe;color:#2563eb">👤</div><div class="n-text"><b>New lead</b> · Olivia Grant from Grant & Co. was added.<div class="n-time">3 days ago</div></div></div>
+        </div>
+      </section>
+       <footer class="footer-bar"style="text-align: center;>
+          <div>© 2026 Universal CRM · All rights reserved.</div>
+          <div><a href="privacy.html">Privacy</a> · <a href="#">Terms</a> · <a href="support.html">Support</a></div>
+        </footer>
+    </div>
+</div>
+</body>
+</html>

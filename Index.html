@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard Universal CRM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+      <div class="nav-section">
+        <div class="label">Main</div>
+        <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="nav-section">
+        <div class="label">Workspace</div>
+        <a class="nav-item" href="employees.html">👤 <span>Employees</span></a>
+        <a class="nav-item" href="reports.html">📊 <span>Reports</span></a>
+        <a class="nav-item" href="settings.html">⚙️ <span>Settings</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Day 1 build</div>
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+      <!-- TOP NAV -->
+      <header class="topbar">
+        <div class="search">
+          <span>🔍</span>
+          <input type="search" placeholder="Search customers, leads, deals…" />
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" title="Notifications">
+            🔔<span class="badge-dot"></span>
+          </button>
+          <button class="icon-btn" title="Messages">✉️</button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div>
+              <div class="name">Nino</div>
+              <div class="role">Administrator</div>
+            </div>
+            <span class="chev">▾</span>
+            <div class="dropdown">
+              <a href="#">My Profile</a>
+              <a href="#">Account Settings</a>
+              <a href="#">Billing</a>
+              <hr />
+              <a href="login.html">Sign out</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- CONTENT -->
+      <section class="content">
+        <div class="page-head">
+          <div>
+            <h1>Dashboard</h1>
+            <p>Welcome back, Nino here's what's happening today.</p>
+          </div>
+          <button class="btn" style="width:auto; padding:10px 16px;">+ New Customer</button>
+        </div>
+
+        <!-- STATISTICS -->
+        <div class="stats">
+          <div class="stat-card">
+            <div class="top">
+              <div class="label">Total Customers</div>
+              <div class="icon-box blue">👥</div>
+            </div>
+            <div class="value">2,845</div>
+            <div class="delta">▲ 12.5% this month</div>
+          </div>
+          <div class="stat-card">
+            <div class="top">
+              <div class="label">Active Leads</div>
+              <div class="icon-box green">📈</div>
+            </div>
+            <div class="value">1,234</div>
+            <div class="delta">▲ 8.2% this month</div>
+          </div>
+          <div class="stat-card">
+            <div class="top">
+              <div class="label">Employees</div>
+              <div class="icon-box purple">👤</div>
+            </div>
+            <div class="value">86</div>
+            <div class="delta">▲ 3 new hires</div>
+          </div>
+          <div class="stat-card">
+            <div class="top">
+              <div class="label">Pending Tasks</div>
+              <div class="icon-box orange">✅</div>
+            </div>
+            <div class="value">47</div>
+            <div class="delta down">▼ 5.1% vs last week</div>
+          </div>
+        </div>
+
+        <!-- CHART + ACTIVITY -->
+        <div class="row">
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Revenue Overview</h3>
+              <select>
+                <option>Last 7 months</option>
+                <option>Last 12 months</option>
+              </select>
+            </div>
+            <div class="chart">
+              <div class="bar-wrap"><div class="bar-stack"><div class="bar" style="height:55%"></div><div class="bar alt" style="height:25%"></div></div><div class="bar-label">Jan</div></div>
+              <div class="bar-wrap"><div class="bar-stack"><div class="bar" style="height:70%"></div><div class="bar alt" style="height:20%"></div></div><div class="bar-label">Feb</div></div>
+              <div class="bar-wrap"><div class="bar-stack"><div class="bar" style="height:45%"></div><div class="bar alt" style="height:30%"></div></div><div class="bar-label">Mar</div></div>
+              <div class="bar-wrap"><div class="bar-stack"><div class="bar" style="height:80%"></div><div class="bar alt" style="height:15%"></div></div><div class="bar-label">Apr</div></div>
+              <div class="bar-wrap"><div class="bar-stack"><div class="bar" style="height:65%"></div><div class="bar alt" style="height:22%"></div></div><div class="bar-label">May</div></div>
+              <div class="bar-wrap"><div class="bar-stack"><div class="bar" style="height:90%"></div><div class="bar alt" style="height:10%"></div></div><div class="bar-label">Jun</div></div>
+              <div class="bar-wrap"><div class="bar-stack"><div class="bar" style="height:75%"></div><div class="bar alt" style="height:18%"></div></div><div class="bar-label">July</div></div>
+            </div>
+            <div class="chart-legend">
+              <span><span class="swatch"></span> Revenue</span>
+              <span><span class="swatch alt"></span> Expenses</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Recent Activity</h3>
+              <a href="#" style="font-size:13px;">View all</a>
+            </div>
+            <div class="activity">
+              <div class="activity-item">
+                <div class="avatar">JM</div>
+                <div>
+                  <div class="text"><b>James Miller</b> closed a deal with Acme Corp.</div>
+                  <div class="time">2 minutes ago</div>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="avatar" style="background:linear-gradient(135deg,#10b981,#059669)">EL</div>
+                <div>
+                  <div class="text"><b>Emma Lee</b> added 12 new leads.</div>
+                  <div class="time">1 hour ago</div>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="avatar" style="background:linear-gradient(135deg,#f59e0b,#ea580c)">RK</div>
+                <div>
+                  <div class="text"><b>Ryan Kim</b> updated customer profile for Globex.</div>
+                  <div class="time">3 hours ago</div>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="avatar" style="background:linear-gradient(135deg,#ef4444,#b91c1c)">AP</div>
+                <div>
+                  <div class="text"><b>Ava Patel</b> completed 4 pending tasks.</div>
+                  <div class="time">Yesterday</div>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="avatar">N</div>
+                <div>
+                  <div class="text"><b>SereneH</b> invited 2 new employees.</div>
+                  <div class="time">Yesterday</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

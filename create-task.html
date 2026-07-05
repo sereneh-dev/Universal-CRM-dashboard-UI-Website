@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Create Task · Universal CRM</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+      <div class="nav-section">
+        <div class="label">Main</div>
+        <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="nav-section">
+        <div class="label">Account</div>
+        <a class="nav-item " href="./profile.html">👤 <span>Profile</span></a>
+        <a class="nav-item " href="./account-settings.html">⚙️ <span>Settings</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Universal CRM</div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <div class="search"><span>🔍</span><input type="search" placeholder="Search…" /></div>
+        <div class="top-actions">
+          <button class="icon-btn" onclick="location.href='./notifications.html'">🔔<span class="badge-dot"></span></button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div><div class="name">Nino</div><div class="role">Administrator</div></div>
+            <span class="chev">▾</span>
+            <div class="dropdown"><a href="./profile.html">My Profile</a><a href="./account-settings.html">Settings</a><hr /><a href="./login.html">Sign out</a></div>
+          </div>
+        </div>
+      </header>
+      <section class="content">
+<div class="page-head"><div><h1>Create Task</h1><p><a href="./tasks.html">← Back to tasks</a></p></div></div>
+        <form class="form-card" onsubmit="event.preventDefault(); alert('Task created (demo)'); location='./tasks.html'">
+          <h2>Task Details</h2><p class="hint">Fill in the task info and assign it to a teammate.</p>
+          <div class="form-grid">
+            <div class="section-title">Basics</div>
+            <div class="full"><label>Task title *</label><input required placeholder="e.g. Prepare Q3 report" /></div>
+            <div class="full"><label>Description</label><textarea placeholder="Add context, links, and acceptance criteria…"></textarea></div>
+            <div class="section-title">Assignment</div>
+            <div><label>Assignee</label><select><option>Sarah Adams</option><option>Mark Lee</option><option>Priya Shah</option><option>James Diaz</option></select></div>
+            <div><label>Reporter</label><select><option>Sarah Adams</option><option>Ravi Mehta</option></select></div>
+            <div><label>Priority</label><select><option>High</option><option>Medium</option><option>Low</option></select></div>
+            <div><label>Status</label><select><option>To Do</option><option>In Progress</option><option>Completed</option></select></div>
+            <div><label>Start date</label><input type="date" /></div>
+            <div><label>Due date</label><input type="date" /></div>
+            <div class="section-title">Related</div>
+            <div><label>Linked customer</label><select><option>—</option><option>Acme Corp</option><option>Globex</option></select></div>
+            <div><label>Linked deal</label><select><option>—</option><option>Acme Renewal</option><option>Globex Expansion</option></select></div>
+          </div>
+          <div class="form-actions"><a class="btn btn-outline btn-sm" href="./tasks.html">Cancel</a><button class="btn btn-sm">Create Task</button></div>
+        </form>
+      </section>
+        <footer class="footer-bar">
+          <div>© 2026 Universal CRM · All rights reserved.</div>
+          <div><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Support</a></div>
+        </footer>
+    </div>
+</div>
+</body>
+</html>

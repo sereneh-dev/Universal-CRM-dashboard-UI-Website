@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leads  Universal CRM</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+
+      <div class="nav-section">
+        <div class="label">Main</div>
+         <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="nav-section">
+        <div class="label">Workspace</div>
+        <a class="nav-item" href="#">👤 <span>Employees</span></a>
+        <a class="nav-item" href="#">📊 <span>Reports</span></a>
+        <a class="nav-item" href="#">⚙️ <span>Settings</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Day 2 build</div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="search">
+          <span>🔍</span>
+          <input type="search" placeholder="Search customers, leads, deals…" />
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn">🔔<span class="badge-dot"></span></button>
+          <button class="icon-btn">✉️</button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div><div class="name">Nino</div><div class="role">Administrator</div></div>
+            <span class="chev">▾</span>
+            <div class="dropdown">
+              <a href="#">My Profile</a><a href="#">Settings</a><hr /><a href="./login.html">Sign out</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="page-head">
+          <div>
+            <h1>Lead Management</h1>
+            <p>Track sales leads, sources, and pipeline stage in one place.</p>
+          </div>
+          <a class="btn btn-sm" href="./add-lead.html">＋ Add Lead</a>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-inline">
+            <span>🔍</span>
+            <input type="search" placeholder="Search leads by name or company…" />
+          </div>
+          <select class="filter-select">
+            <option>All Stages</option><option>New</option><option>Contacted</option>
+            <option>Qualified</option><option>Proposal</option><option>Won</option><option>Lost</option>
+          </select>
+          <select class="filter-select">
+            <option>All Sources</option><option>Website</option><option>Referral</option>
+            <option>LinkedIn</option><option>Cold Call</option><option>Event</option>
+          </select>
+          <select class="filter-select">
+            <option>All Owners</option><option>Nino</option><option>Mark</option>
+          </select>
+          <button class="btn btn-sm btn-outline">⬇ Export</button>
+        </div>
+
+        <div class="table-wrap">
+          <div class="table-scroll">
+            <table class="data">
+              <thead>
+                <tr>
+                  <th>Lead</th><th>Company</th><th>Source</th><th>Stage</th>
+                  <th>Value</th><th>Owner</th><th>Last Contact</th><th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">OG</div><div><div class="u-name">Olivia Grant</div><div class="u-sub">olivia@grant.co</div></div></div></td>
+                  <td>Grant & Co.</td><td>Website</td>
+                  <td><span class="badge info">Qualified</span></td>
+                  <td>$18,000</td><td>Nino</td><td>2h ago</td>
+                  <td><div class="row-actions"><button class="row-btn">👁</button><button class="row-btn">✎</button><button class="row-btn danger">🗑</button></div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">DB</div><div><div class="u-name">Daniel Brooks</div><div class="u-sub">daniel@peak.io</div></div></div></td>
+                  <td>Peak Robotics</td><td>Referral</td>
+                  <td><span class="badge purple">Proposal</span></td>
+                  <td>$42,500</td><td>Mark</td><td>Yesterday</td>
+                  <td><div class="row-actions"><button class="row-btn">👁</button><button class="row-btn">✎</button><button class="row-btn danger">🗑</button></div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">IS</div><div><div class="u-name">Isabella Stone</div><div class="u-sub">bella@northstar.com</div></div></div></td>
+                  <td>Northstar Group</td><td>LinkedIn</td>
+                  <td><span class="badge muted">New</span></td>
+                  <td>$8,900</td><td>Nino</td><td>3d ago</td>
+                  <td><div class="row-actions"><button class="row-btn">👁</button><button class="row-btn">✎</button><button class="row-btn danger">🗑</button></div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">LW</div><div><div class="u-name">Lucas Wright</div><div class="u-sub">lucas@finch.dev</div></div></div></td>
+                  <td>Finch Digital</td><td>Cold Call</td>
+                  <td><span class="badge warning">Contacted</span></td>
+                  <td>$5,200</td><td>Mark</td><td>4d ago</td>
+                  <td><div class="row-actions"><button class="row-btn">👁</button><button class="row-btn">✎</button><button class="row-btn danger">🗑</button></div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">HN</div><div><div class="u-name">Harper Nolan</div><div class="u-sub">harper@atlas.io</div></div></div></td>
+                  <td>Atlas Ventures</td><td>Event</td>
+                  <td><span class="badge success">Won</span></td>
+                  <td>$67,000</td><td>Nino</td><td>1 week ago</td>
+                  <td><div class="row-actions"><button class="row-btn">👁</button><button class="row-btn">✎</button><button class="row-btn danger">🗑</button></div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">CR</div><div><div class="u-name">Chloe Reid</div><div class="u-sub">chloe@vertex.co</div></div></div></td>
+                  <td>Vertex Cloud</td><td>Website</td>
+                  <td><span class="badge danger">Lost</span></td>
+                  <td>$14,300</td><td>Mark</td><td>2 weeks ago</td>
+                  <td><div class="row-actions"><button class="row-btn">👁</button><button class="row-btn">✎</button><button class="row-btn danger">🗑</button></div></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-user"><div class="avatar">BT</div><div><div class="u-name">Benjamin Tan</div><div class="u-sub">ben@quill.app</div></div></div></td>
+                  <td>Quill App</td><td>Referral</td>
+                  <td><span class="badge info">Qualified</span></td>
+                  <td>$23,750</td><td>Nino</td><td>Today</td>
+                  <td><div class="row-actions"><button class="row-btn">👁</button><button class="row-btn">✎</button><button class="row-btn danger">🗑</button></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <div>Showing <b>1–7</b> of <b>1,234</b> leads</div>
+            <div class="pager">
+              <button disabled>‹</button>
+              <button class="active">1</button>
+              <button>2</button>
+              <button>3</button>
+              <button>…</button>
+              <button>176</button>
+              <button>›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

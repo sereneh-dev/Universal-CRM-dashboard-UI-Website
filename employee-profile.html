@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Employee Profile · Universal CRM</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+      <div class="logo"><div class="dot">U</div> <span>Universal CRM</span></div>
+      <div class="nav-section">
+        <div class="label">Main</div>
+        <a class="nav-item " href="./Index.html">🏠 <span>Dashboard</span></a>
+        <a class="nav-item " href="./customers.html">👥 <span>Customers</span></a>
+        <a class="nav-item " href="./leads.html">📈 <span>Leads</span></a>
+        <a class="nav-item " href="./tasks.html">✅ <span>Tasks</span></a>
+        <a class="nav-item " href="./meetings.html">📅 <span>Meetings</span></a>
+        <a class="nav-item " href="./calendar.html">🗓️ <span>Calendar</span></a>
+        <a class="nav-item " href="./notifications.html">🔔 <span>Notifications</span></a>
+      </div>
+      <div class="nav-section">
+        <div class="label">Account</div>
+        <a class="nav-item " href="./profile.html">👤 <span>Profile</span></a>
+        <a class="nav-item " href="./account-settings.html">⚙️ <span>Settings</span></a>
+      </div>
+      <div class="sidebar-foot">v1.0.0 · Universal CRM</div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <div class="search"><span>🔍</span><input type="search" placeholder="Search…" /></div>
+        <div class="top-actions">
+          <button class="icon-btn" onclick="location.href='./notifications.html'">🔔<span class="badge-dot"></span></button>
+          <div class="profile" tabindex="0">
+            <div class="avatar">N</div>
+            <div><div class="name">Nino</div><div class="role">Administrator</div></div>
+            <span class="chev">▾</span>
+            <div class="dropdown"><a href="./profile.html">My Profile</a><a href="./account-settings.html">Settings</a><hr /><a href="./login.html">Sign out</a></div>
+          </div>
+        </div>
+      </header>
+      <section class="content">
+<div class="page-head"><div><h1>Employee Profile</h1><p><a href="./employees.html">← Back to employees</a></p></div>
+          <div style="display:flex;gap:8px"><a href="#" class="btn btn-outline btn-sm">Message</a><a href="#" class="btn btn-sm">Edit</a></div>
+        </div>
+        <div class="profile-grid">
+          <div class="profile-card">
+            <div class="profile-hero">
+              <div class="avatar-lg">N</div>
+              <h2>N</h2><div class="title">Sales Manager · Sales Team</div>
+              <span class="badge success">Active</span>
+            </div>
+            <ul class="info-list">
+              <li><span class="k">Email</span><span class="v">nino@universal.co</span></li>
+              <li><span class="k">Phone</span><span class="v">+1 415-555-0134</span></li>
+              <li><span class="k">Location</span><span class="v">San Francisco, CA</span></li>
+              <li><span class="k">Joined</span><span class="v">Mar 12, 2023</span></li>
+              <li><span class="k">Manager</span><span class="v">Ravi Mehta</span></li>
+            </ul>
+          </div>
+          <div>
+            <div class="stats" style="grid-template-columns:repeat(3,1fr)">
+              <div class="stat-card"><div class="top"><span class="label">Active Tasks</span><div class="icon-box blue">✅</div></div><div class="value">24</div><div class="delta">+3 this week</div></div>
+              <div class="stat-card"><div class="top"><span class="label">Closed Deals</span><div class="icon-box green">💼</div></div><div class="value">12</div><div class="delta">+2 this month</div></div>
+              <div class="stat-card"><div class="top"><span class="label">Performance</span><div class="icon-box purple">⭐</div></div><div class="value">96%</div><div class="delta">Above target</div></div>
+            </div>
+            <div class="panel" style="margin-top:20px">
+              <div class="panel-head"><h3>Recent Activity</h3></div>
+              <div class="timeline">
+                <div class="tl-item"><div class="tl-dot">✅</div><div><div class="text">Completed task <b>Prepare Q2 report</b></div><div class="time">2 hours ago</div></div></div>
+                <div class="tl-item"><div class="tl-dot">💼</div><div><div class="text">Closed deal with <b>Acme Corp</b> · $24,000</div><div class="time">Yesterday</div></div></div>
+                <div class="tl-item"><div class="tl-dot">📅</div><div><div class="text">Scheduled meeting with <b>Globex</b></div><div class="time">2 days ago</div></div></div>
+                <div class="tl-item"><div class="tl-dot">👤</div><div><div class="text">Added new lead <b>Olivia Grant</b></div><div class="time">3 days ago</div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+        <footer class="footer-bar">
+          <div style="text-align: center;">© 2026 Universal CRM · All rights reserved.</div>
+          <div style="text-align: center;"><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Support</a></div>
+        </footer>
+    </div>
+</div>
+</body>
+</html>
